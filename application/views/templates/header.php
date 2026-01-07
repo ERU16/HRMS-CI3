@@ -19,6 +19,46 @@
 
     <!-- Custom styles for this template-->
     <link href="<?= base_url('assets/');?>css/sb-admin-2.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f7fb;
+        }
+
+        .dashboard-header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .avatar {
+            width: 64px;
+            height: 64px;
+            background: rgba(255,255,255,.25);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            font-weight: 600;
+        }
+
+        .stat-card {
+            border-radius: 16px;
+            box-shadow: 0 10px 20px rgba(0,0,0,.05);
+        }
+
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+    </style>
 </head>
 
 <body id="page-top">

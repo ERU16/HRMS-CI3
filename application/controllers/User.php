@@ -10,7 +10,12 @@ class User extends CI_Controller {
     }
 
     public function index(){
-        $data['user'] = $this->db->get_where('users', ['NIM' => $this->session->userdata('NIM')])->row_array();
+        $this->load->model('Employee_model');
+
+        $data['employees'] = $this->Employee_model->get_all_employees();
+        $data['total_employee'] = $this->Employee_model->count_employees();
+        $data['present_today'] = $this->Employee_model->count_present_today();
+
         $data['title'] = "My Profile";
         $this->load->view('templates/header', $data);
         $this->load->view('templates/sidebar', $data);
